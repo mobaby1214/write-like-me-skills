@@ -4,7 +4,7 @@ description: Build a short voice card from my own writing samples so drafts soun
 license: MIT
 metadata:
   author: Heist
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Write Like Me
@@ -28,8 +28,8 @@ Look at these, in this order:
 1. **Rhythm.** Typical sentence length in words. The share of short sentences (six words or fewer). The longest sentence. Typical paragraph length in sentences. One-line paragraphs, if I use them.
 2. **Openings.** How my pieces start: a fact, a moment, a question, a claim, a greeting. Quote the first lines.
 3. **Endings.** How they stop: an ask, a question, a flat last line, a sign-off. Quote them.
-4. **Who is speaking to whom.** I, we or neither. Whether I say "you". Contractions or not.
-5. **Words that are mine.** Words or phrases that appear in two or more samples and that a generic writer would not pick. Quote them exactly.
+4. **Who is speaking to whom.** I, we or neither. Whether I say "you". Search for "we", "us" and "our" before you say I never use them. Contractions or not.
+5. **Words that are mine.** Words or phrases that appear in two or more samples and that a generic writer would not pick. Quote them exactly. For each one, find the two places it appears before you list it; if you can find only one, leave it out or mark it "(one sample)".
 6. **Certainty.** Whether I state things flat or hedge ("I think", "probably"), and how often.
 7. **Punctuation and format.** Questions, exclamation marks, dashes, ellipses, brackets, emoji, hashtags, lists, bold, capital letters. Count them. Zero is a finding.
 8. **What is missing.** Check the samples for the words and patterns in the "Common AI habits" list below. Note the ones that never appear.
